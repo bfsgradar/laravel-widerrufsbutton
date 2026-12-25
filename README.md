@@ -1,6 +1,6 @@
 # Widerrufsbutton für Laravel (§ 356a BGB)
 
-Elektronische Widerrufsfunktion für Shops, SaaS, Kurse und Abos auf Laravel: Footer-Link „Vertrag widerrufen“, barrierefreies Formular, Speicherung mit Zeitstempel, sofortige Eingangsbestätigung per E-Mail. Für Laravel 11, 12 und 13, PHP ab 8.2, MIT-Lizenz. *[English summary below](#english)*
+Elektronische Widerrufsfunktion für Shops, SaaS, Kurse und Abos auf Laravel: Footer-Link „Vertrag widerrufen“, barrierefreies Formular, Speicherung mit Zeitstempel, sofortige Eingangsbestätigung per E-Mail. Für Laravel 11, 12 und 13, PHP ab 8.2, MIT-Lizenz. *[English version](README.en.md)*
 
 ## Einbauen
 
@@ -59,10 +59,6 @@ php artisan widerruf:liste --bestaetigen=17    # Bestätigung (erneut) senden
 Am 25.12.2026 in neuen Projekten mit Laravel 11.57 und 13.49: Formular, Fehlermeldungen und Erfolgsseite im Browser bei 320 und 1280 px ohne axe-Fund, dazu Mailausfall, Datenbankausfall, abgelaufene Sitzung sowie Config-, Route- und View-Cache. Laravel 12 ist freigegeben, aber nicht einzeln getestet. Tests: `composer install && composer test`.
 
 Ihre fertige Seite prüft der kostenlose [Widerrufsbutton-Prüfer](https://bfsgradar.de/tools/widerrufsbutton-pruefen?utm_source=github), für localhost und CI gibt es [pruefen.mjs](https://github.com/bfsgradar/widerrufsbutton#selbsttest-für-jeden-shop-localhost-staging-ci). Ob Sie den Button brauchen und was für digitale Angebote gilt, steht im [Ratgeber](https://bfsgradar.de/ratgeber/widerrufsbutton-onlineshop?utm_source=github#digital).
-
-## English
-
-EU withdrawal button (Directive (EU) 2023/2673, Article 11a) for Laravel 11 to 13: footer link, accessible form, timestamped storage and an acknowledgement email. Install as above and set `'locale' => 'en'` in `config/widerruf.php`. German and English texts are included. National law can require different words; the wording of the directive in all 24 EU languages is in [labels.json](https://github.com/bfsgradar/widerrufsbutton/blob/main/README.en.md).
 
 ## Hinweis
 

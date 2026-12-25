@@ -56,9 +56,13 @@ php artisan widerruf:liste --bestaetigen=17    # Bestätigung (erneut) senden
 
 ## Geprüft
 
-Am 25.12.2026 in neuen Projekten mit Laravel 11.57 und 13.49: Formular, Fehlermeldungen und Erfolgsseite im Browser bei 320 und 1280 px ohne axe-Fund, dazu Mailausfall, Datenbankausfall, abgelaufene Sitzung sowie Config-, Route- und View-Cache. Laravel 12 ist freigegeben, aber nicht einzeln getestet. Tests: `composer install && composer test`.
+Am 25.12.2026 in neuen Projekten mit Laravel 11.57 und 13.49: Formular, Fehlermeldungen und Erfolgsseite im Browser bei 320 und 1280 px ohne axe-Fund, dazu Mailausfall, Datenbankausfall, abgelaufene Sitzung sowie Config-, Route- und View-Cache. Die 8 automatischen Tests laufen auch mit Laravel 12.78 durch. Tests: `composer install && composer test`.
 
 Ihre fertige Seite prüft der kostenlose [Widerrufsbutton-Prüfer](https://bfsgradar.de/tools/widerrufsbutton-pruefen?utm_source=github), für localhost und CI gibt es [pruefen.mjs](https://github.com/bfsgradar/widerrufsbutton#selbsttest-für-jeden-shop-localhost-staging-ci). Ob Sie den Button brauchen und was für digitale Angebote gilt, steht im [Ratgeber](https://bfsgradar.de/ratgeber/widerrufsbutton-onlineshop?utm_source=github#digital).
+
+## Mehrere Kunden-Projekte betreuen
+
+Der kostenlose [Referenz-Check](https://bfsgradar.de/agenturen/referenz-check?utm_source=github) sucht den Button in bis zu 10 Shops auf einmal und prüft sie auf Barrierefreiheit. Vorlagen für Angebot und Abnahmeprotokoll gibt es kostenpflichtig im [Agentur-Kit](https://bfsgradar.de/agentur-kit?utm_source=github#widerrufsbutton) (49 € netto).
 
 ## Hinweis
 

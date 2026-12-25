@@ -40,7 +40,7 @@ Class, table and option names are German: *Widerruf* = withdrawal, *Vertrag* = c
 - **Unknown order numbers are accepted.** A typo must not block a withdrawal.
 - **Suspected spam is stored, not dropped.** The honeypot and the limit (10 per IP address and hour) only stop the automatic email. Review these entries promptly. Behind a proxy, configure `trustProxies`.
 
-Tested on 25 December 2026 with Laravel 11.57 and 13.49. Laravel 12 is allowed but was not tested separately.
+Tested on 25 December 2026 with Laravel 11.57 and 13.49. The 8 automated tests also pass on Laravel 12.78.
 
 ## Other languages
 

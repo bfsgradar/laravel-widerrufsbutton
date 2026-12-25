@@ -1,0 +1,25 @@
+{
+    "name": "bfsgradar/laravel-widerrufsbutton",
+    "description": "Laravel: Widerrufsbutton nach § 356a BGB mit barrierefreiem Formular, Speicherung mit Zeitstempel und Eingangsbestätigung per E-Mail. EU withdrawal button (Directive (EU) 2023/2673, Art. 11a) for Laravel shops, SaaS and subscriptions.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "widerrufsbutton", "widerruf", "356a BGB", "withdrawal button", "right of withdrawal", "eu 2023/2673", "accessibility"],
+    "homepage": "https://bfsgradar.de/ratgeber/widerrufsbutton-onlineshop#laravel",
+    "authors": [{ "name": "BFSG-Radar", "homepage": "https://bfsgradar.de" }],
+    "support": { "issues": "https://github.com/bfsgradar/laravel-widerrufsbutton/issues", "docs": "https://bfsgradar.de/ratgeber/widerrufsbutton-onlineshop#laravel" },
+    "require": {
+        "php": "^8.2",
+        "ext-mbstring": "*",
+        "illuminate/console": "^11.0|^12.0|^13.0",
+        "illuminate/database": "^11.0|^12.0|^13.0",
+        "illuminate/mail": "^11.0|^12.0|^13.0",
+        "illuminate/routing": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/view": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": { "orchestra/testbench": "^9.0|^10.0|^11.0", "phpunit/phpunit": "^11.0|^12.0" },
+    "autoload": { "psr-4": { "Bfsgradar\\Widerrufsbutton\\": "src/" } },
+    "autoload-dev": { "psr-4": { "Bfsgradar\\Widerrufsbutton\\Tests\\": "tests/" } },
+    "scripts": { "test": "phpunit" },
+    "extra": { "laravel": { "providers": ["Bfsgradar\\Widerrufsbutton\\WiderrufServiceProvider"] } }
+}

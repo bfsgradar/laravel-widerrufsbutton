@@ -1,0 +1,2 @@
+{{-- Hervorgehobener Link für den Footer jeder Seite. Eigene Farben: <x-widerruf::link style="…" /> oder class="…" --}}
+<a href="{{ route('widerruf') }}" {{ $attributes->has('class') || $attributes->has('style') ? $attributes : $attributes->merge(['style' => 'display:inline-block;padding:.6rem 1rem;font-weight:600;color:#1a1a1a;background:#fff;border:2px solid #1a1a1a;text-decoration:none']) }}>{{ \Bfsgradar\Widerrufsbutton\Texte::t('link') }}</a>
